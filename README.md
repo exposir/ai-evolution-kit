@@ -7,6 +7,8 @@
 
 # AI Evolution Kit
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 > 从 Script Boy 进化为 AI Architect 的 22 章节学习计划 + 全栈验证
 
 一个系统化的 AI 应用开发学习项目，涵盖从基础 Chat 到生产级 Agent 系统的完整技术栈。
