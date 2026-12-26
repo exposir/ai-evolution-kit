@@ -277,4 +277,4 @@ Next.js ──▶ 流式 UI ──▶ 生成式 UI ──▶ NestJS
 
 ## License
 
-MIT
+[MITNC-1.1](LICENSE)
